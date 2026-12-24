@@ -1,2 +1,2 @@
-import os, json
-print(json.dumps(dict(tool='Wayland_Window_Audit_CLI',load=os.getloadavg())))
+import os,json
+print(json.dumps(dict(session=os.getenv("XDG_SESSION_TYPE"),desktop=os.getenv("XDG_CURRENT_DESKTOP"))))
